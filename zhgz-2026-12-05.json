@@ -5,61 +5,38 @@
   "start": "2026-12-05",
   "end": "2027-01-09"
  },
- "count": 32,
+ "count": 48,
  "offers": [
   {
-   "id": "5-746",
-   "title": "Morgenfütterung",
-   "gz": "GZ Buchegg",
-   "recurrence": "multiple",
+   "id": "16-8726",
+   "title": "Glasiere deine Keramikobjekte",
+   "gz": "GZ Seebach",
+   "recurrence": "single",
    "dates": [
     {
      "date": "2026-12-05",
-     "start": "09:00",
-     "end": "10:00"
-    },
-    {
-     "date": "2026-12-07",
-     "start": "09:00",
-     "end": "10:00"
-    },
-    {
-     "date": "2026-12-11",
-     "start": "09:00",
-     "end": "10:00"
-    },
-    {
-     "date": "2026-12-14",
-     "start": "09:00",
-     "end": "10:00"
-    },
-    {
-     "date": "2026-12-18",
-     "start": "09:00",
-     "end": "10:00"
-    },
-    {
-     "date": "2026-12-19",
-     "start": "09:00",
-     "end": "10:00"
+     "start": "11:00",
+     "end": "16:00"
     }
    ],
    "categories": [
-    "Tiere/Natur"
+    "Werken/Gestalten"
    ],
    "target_groups": [
+    "erwachsene",
     "familien",
+    "jugendliche",
     "kinder"
    ],
-   "schedule": "Mo, Fr und Sa um 9.00 Uhr\n(ausser in den Schulferien)\nAchtung, für die Morgenfütterung am Montag, ist der Anmeldeschluss am vorherigen Samstag um 16 Uhr!",
-   "location": "Stall\nGZ Buchegg\nBucheggstr. 93\n8057 Zürich",
-   "cost": "kostenlos",
-   "price_chf_min": 0.0,
-   "registration": true,
-   "notes": "",
-   "description": "Besuchende können nach telefonischer Voranmeldung bei der Morgenfütterung der Tiere mithelfen.",
-   "image_url": null,
-   "url": "https://gz-zh.ch/gz-buchegg/angebote/morgenfuetterung/"
+   "schedule": "",
+   "location": "Atelier\nGZ Seebach / Provisorium\nHertensteinstrasse 20\n8052 Zürich",
+   "cost": "CHF 5.00",
+   "price_chf_min": 5.0,
+   "registration": false,
+   "notes": "Es kann nur glasiert und nicht getöpfert werden!",
+   "description": "Wir brauchen Platz! Deshalb möchten wir euch dazu ermutigen, eure Objekte und Kunstwerke zu vollenden!\nDieses Angebot richtet sich an Alle (Kinder und Erwachsene), die ihre rohgebrannten Keramikobjekte fertigstellen (glasieren) möchten, die sie bei uns getöpfert haben.\nAn diesem Samstag kann\nnur glasiert und nicht getöpfert\nwerden. Zusätzlich werden jene rohgebrannten Objekte, die älter sind als 6 Monate, freigegeben für Alle. Ihr könnt sie glasieren und gratis mit nach Hause nehmen.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2026/01/IMG_4495-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/glasieren-eurer-keramikobjekte/"
   },
   {
    "id": "2-152",
@@ -510,6 +487,85 @@
    "url": "https://gz-zh.ch/gz-oerlikon/angebote/sonntagzoerlikon-2/"
   },
   {
+   "id": "13-1827",
+   "title": "Der Samichlaus kommt vorbei",
+   "gz": "GZ Oerlikon",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "16:30",
+     "end": "18:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Auf der Wiese vor dem Baumackerschulhaus\nTreffpunkt: Draussen vor dem GZ-Café im EG",
+   "cost": "Kostenlos mit Kollekte",
+   "price_chf_min": 0.0,
+   "registration": true,
+   "notes": "Der Anlass findet draussen statt.",
+   "description": "Der Samichlaus kommt im GZ Oerlikon vorbei und erzählt uns eine Geschichte.\nEr freut sich auf viele Kinder in Begleitung von Erwachsenen. Ganz gerne hört er Versli und Lieder.\nJedes angemeldete Kind bekommt ein\nSamichlaussäckli.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2019/10/20191206_162540-Kopie-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/de-samichlaus-zbsuech-2/"
+  },
+  {
+   "id": "5-746",
+   "title": "Morgenfütterung",
+   "gz": "GZ Buchegg",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-07",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-11",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "09:00",
+     "end": "10:00"
+    }
+   ],
+   "categories": [
+    "Tiere/Natur"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Mo, Fr und Sa um 9.00 Uhr\n(ausser in den Schulferien)\nAchtung, für die Morgenfütterung am Montag, ist der Anmeldeschluss am vorherigen Samstag um 16 Uhr!",
+   "location": "Stall\nGZ Buchegg\nBucheggstr. 93\n8057 Zürich",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": true,
+   "notes": "",
+   "description": "Besuchende können nach telefonischer Voranmeldung bei der Morgenfütterung der Tiere mithelfen.",
+   "image_url": null,
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/morgenfuetterung/"
+  },
+  {
    "id": "5-5998",
    "title": "Kerzenziehen für Schulklassen",
    "gz": "GZ Buchegg",
@@ -810,6 +866,36 @@
    "url": "https://gz-zh.ch/gz-affoltern/angebote/offenes-spielzimmer/"
   },
   {
+   "id": "2-7221",
+   "title": "Vorlesen im Spielzimmer",
+   "gz": "GZ Affoltern",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "10:00",
+     "end": "10:30"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Sprachen/Literatur"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Mi 09.09.26, 10.00 Uhr\nMi 28.10.26, 10.00 Uhr\nMi 09.12.26, 10.00 Uhr",
+   "location": "GZ Affoltern, Clubraum 2, Bodenacker 25",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "Das Vorlesen für Kinder von ca. 2-4 Jahren findet während dem\nOffenen Spielzimmer\nstatt.",
+   "description": "Unsere Freiwillige Sabine liest im Offenen Spielzimmer eine spannende Geschichte vor. Kinder dürfen mitmachen und gemeinsam mit ihr die Welt der Geschichten entdecken.\nDanach besucht uns eine Mitarbeiterin der Bibliothek (PBZ Affoltern). Sie informiert alle Interessierten über weitere Leseangebote für Kinder und Familien.\nAlle Kinder im Vorschulalter und ihre Bezugspersonen sind herzlich eingeladen – zum Geschichten hören und Spielen.\nWir freuen uns auf euch!",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2026/07/Vorlesen2-1190x900.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/vorlesen-im-spielzimmer/"
+  },
+  {
    "id": "13-3515",
    "title": "Playball Watch Me Play",
    "gz": "GZ Oerlikon",
@@ -994,6 +1080,35 @@
    "url": "https://gz-zh.ch/gz-oerlikon/angebote/tueftel-werkstatt/"
   },
   {
+   "id": "16-666",
+   "title": "Holzwerkstatt für Kinder",
+   "gz": "GZ Seebach",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "jugendliche",
+    "kinder"
+   ],
+   "schedule": "Jeden Mittwochnachmittag von 14.00 - 17.00\nAusser in den Schulferien.",
+   "location": "Werkstatt\nGZ Seebach / Provisorium\nHertensteinstrasse 20\n8052 Zürich",
+   "cost": "CHF 9.00 inkl. Materialkosten\nKulturlegi 50% Ermässigung",
+   "price_chf_min": 9.0,
+   "registration": false,
+   "notes": "Für Kinder ab 6 Jahren\nWir zügeln zurück!\nAchtung: ab dem 17. Dezember 2026 finden keine Angebote in der Werkstatt mehr statt! Wir zügeln zurück ins sanierte GZ und freuen uns, euch ab dem 13. April 2027 wieder im Atelier zu begrüssen.",
+   "description": "Werken für Kinder ab 6 Jahren\nHast du Freude am Sägen, Hämmern, Raspeln, Leimen und Malen? Am Erfinden, Bauen, Basteln und Gestalten? Dann bist du hier am richtigen Ort!\nIn der Werkstatt kannst du, mit oder ohne Vorkenntnisse, Ideen mit Holz oder anderen Materialien verwirklichen. Selbständiges Planen, Tüfteln und Ausprobieren stehen beim Kinderwerken im Zentrum. Natürlich stehen wir bei Bedarf mit Rat und Tat zur Seite.\nHolzwerkstoffe, Karton, Farben, Draht und viele weitere Materialien stehen deinem Erfindergeist zur Verfügung.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2018/10/hlz-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/saegen-raspeln-leimen-nageln/"
+  },
+  {
    "id": "16-2443",
    "title": "Indoorspielplatz",
    "gz": "GZ Seebach",
@@ -1056,6 +1171,95 @@
    "url": "https://gz-zh.ch/gz-seebach/angebote/kinderatelier-in-leutschenbach/"
   },
   {
+   "id": "16-8133",
+   "title": "Weihnachtsbasteln für Kinder",
+   "gz": "GZ Seebach",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Atelier und Werkstatt",
+   "cost": "Je nach Materialverbrauch",
+   "price_chf_min": null,
+   "registration": null,
+   "notes": "Für Kinder ab 6 Jahren, jüngere in Begleitung",
+   "description": "Es wird weihnachtlich in Werkstatt und Atelier. Bastle bei uns Dekorationen für die Adventszeit oder drucke deine eigenen Karten und Geschenkanhänger.\nNatürlich darf auch etwas Kitsch und Glimmer nicht fehlen!",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2025/11/IMG_4330-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/weihnachtsbasteln-fuer-kinder-2/"
+  },
+  {
+   "id": "5-12334",
+   "title": "Bon App",
+   "gz": "GZ Buchegg",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "15:00",
+     "end": "16:00"
+    }
+   ],
+   "categories": [
+    "Theater"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Grosser Saal\nGZ Buchegg\nBucheggstrasse 93\n8057 Zürich",
+   "cost": "15.-\nper Vorverkauf, Bar oder Twint",
+   "price_chf_min": 15.0,
+   "registration": true,
+   "notes": "Sprache: Dialekt\nDauer: 60 Minuten\nAlter: ab 8 Jahren",
+   "description": "Heute gibt es für alles die passende App. Sie sind uns Freund*in und Helfer*in. Kein unnötiger Stress aus dem Haus zu gehen; mit ein, zwei Klicks sind Antworten aus dem Internet, coole Klamotten und Essen parat – direkt an die Haustüre geliefert.\nIm Stück «Bon App!» tauchen wir in die stressige Realität von Frank und Carlos ein, die für den Lieferservice „Super Blitz“ arbeiten. Jede Minute kommen neue Bestellungen rein, im Lager stapeln sich Pakete und die Fertiggerichte müssen heiss und sofort geliefert werden.\nFrank und Carlos radeln um die Wette, jonglieren mit Paketen und lassen sich selbst von den schwersten Lieferrucksäcken nicht umhauen. Doch dann entgleist die Situation; auf einen Sturz und viel Lärm folgt tosende Stille, das Internet ist kaputt. In der netzfreien Zone bleibt Frank und Carlos nichts anderes übrig, als eine Pause einzulegen und sich selbst zu versorgen.\nTeatro Lata\nwurde 2022 vom Theatermacher Gustavo Nanez und der Kulturwissenschaftlerin Angela Sanders ins Leben gerufen und steht für musikalisches, fantasievolles und trashiges Theater mit einem tragenden Diversitätsgedanken. Teatro Lata setzt auf eine Art des Theatermachens, die komplexe Themen zu einem Erzählstoff für junges Publikum herunterbricht, den Stoff mit Elementen aus Popkultur aufmischt und mit einfachen Mitteln musikalische und witzige Stücke kreiert, die sich im Bereich des Erzähl- und Objekttheaters verorten.\nCast:\nSpiel & Musik: Gustavo Nanez & Dominik Blumer\nCo-Regie: Gustavo Nanez & Angela Sanders\nEndregie: Michel Schröder\nChoreografie: Manel Salas Palau\nAusstattung: Sara Giancane\nBühne: Gustavo Nanez\nLicht & Technik: Rafael Haldenwang\nMix & Mastering: Ramon Orza\nTheaterpädagogik: Silvana Peterelli\nSocial Media: Samara Leite Walt\nIdee, Konzept & Produktion: Angela Sanders\nVorstellung:\nMi, 09.12.26, 15:00 Uhr (öffentliche Vorstellung)\nSchulvorstellungen:\nDi, 08.12.26, 10:00 Uhr (Schulvorstellung)\nMi, 09.12.26, 10:00 Uhr (Schulvorstellung)",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2026/06/Bild-Bon-App-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/bonapp/"
+  },
+  {
+   "id": "2-2567",
+   "title": "Atelier für Kleinkinder",
+   "gz": "GZ Affoltern",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-10",
+     "start": "09:30",
+     "end": "11:30"
+    }
+   ],
+   "categories": [
+    "Spiel",
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Jeweils Do, 09:30-11:30\nohne Schulferien",
+   "location": "GZ Affoltern, Bodenacker 25, Atelier UG",
+   "cost": "CHF 9.00 pro Familie\nKulturlegi 1/2 Preis",
+   "price_chf_min": 9.0,
+   "registration": false,
+   "notes": "Für Kinder von 0-4 Jahre mit Begleitung.\n26.11.26: Kleine Advents-Töpfe dekorieren\n03.12.26: Kerzenziehen mit den Kleinen\n10.12.26: Spielen und Bewegen im Saal",
+   "description": "Die Bastelschatztruhe liegt versteckt im Atelier bereit.\nBilderbücher, Materialien und Spiele zum Sinne Erfahren warten auf euch.\nDie Kinder können nach Lust und Laune, in eigenem Tempo und so lange sie mögen experimentieren und ausprobieren.\nDie Erwachsenen begleiten und beobachten die Kinder in ihrem kreativen Tun.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2021/03/IMG_1207-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/kleinkinderatelier/"
+  },
+  {
    "id": "13-820",
    "title": "De chli Pinsel",
    "gz": "GZ Oerlikon",
@@ -1088,6 +1292,38 @@
    "description": "Willkommen in der Welt der Kreativität! Offene Malwerkstatt für Kinder ab 18 Monaten bis Kindergartenalter mit Begleitung. Malhemden sind vorhanden, die Farben sind ungiftig und leicht auszuwaschen. Es ist keine Anmeldung erforderlich\n.",
    "image_url": "https://gz-zh.ch/app/uploads/sites/13/2019/05/DSC00257-1190x1190.jpg",
    "url": "https://gz-zh.ch/gz-oerlikon/angebote/de-chli-pinsel-2/"
+  },
+  {
+   "id": "16-1645",
+   "title": "Keramik für Alle",
+   "gz": "GZ Seebach",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-10",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "Donnerstag\nZwischen 14:00 - 17:00 Uhr",
+   "location": "Atelier, GZ Seebach",
+   "cost": "CHF 3.-/Kinder\nCHF 5.-/Erwachsene\nplus Materialkosten (nach Gewicht)\nNur Barzahlung möglich",
+   "price_chf_min": 3.0,
+   "registration": false,
+   "notes": "Vorschulkinder in Begleitung",
+   "description": "Offenes Keramik-Atelier am Donnerstagnachmittag für Klein und Gross: Ob Keramikneuling oder erfahrene Hobbykeramikerin – ohne Anmeldung kreativ gestalten und ausprobieren.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2023/10/DSCF6280-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/keramik-fuer-alle/"
   },
   {
    "id": "2-7102",
@@ -1152,6 +1388,63 @@
    "url": "https://gz-zh.ch/gz-affoltern/angebote/dance-bloom/"
   },
   {
+   "id": "16-9427",
+   "title": "Väter-Kinder-Zmorge",
+   "gz": "GZ Seebach",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "09:00",
+     "end": "12:00"
+    }
+   ],
+   "categories": [
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "familien"
+   ],
+   "schedule": "jeweils 9:00 - 12:00 Uhr",
+   "location": "GZ Seebach\nHertensteinstrasse 20\n8052 Zürich\nIm Café",
+   "cost": "10.- pro Familie",
+   "price_chf_min": 10.0,
+   "registration": true,
+   "notes": "",
+   "description": "Väter und ihre Kinder treffen sich einmal im Monat zum Frühstücken, Reden und Spielen im GZ Seebach. Für Essen und Trinken ist gesorgt. Wir decken gemeinsam den Tisch und räumen gemeinsam auf.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2026/04/1920px-Brotscheiben_auf_dem_Fruehstueckstisch-scaled-e1776942628527-1190x822.jpg",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/vaeter-kinder-zmorge/"
+  },
+  {
+   "id": "13-1129",
+   "title": "Vater-Kind-Treff",
+   "gz": "GZ Oerlikon",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "09:30",
+     "end": "12:00"
+    }
+   ],
+   "categories": [
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Café und Innenspielplatz, EG",
+   "cost": "Kostenlos",
+   "price_chf_min": 0.0,
+   "registration": null,
+   "notes": "",
+   "description": "Väter treffen sich mit ihren Kindern (Vorschulalter bis 2. Klasse) im GZ Oerlikon. Kontakte knüpfen, spielen, Zusammensein und wertvolle Gespräch über Erfahrungen rund um das Vatersein stehen im Mittelpunkt unseres Treffs. Der Innenspielplatz bietet kleinen Kindern viel Bewegungsraum.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2022/09/1663851118460-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/vater-kind-treff/"
+  },
+  {
    "id": "5-12842",
    "title": "DER ZAUBERSCHATZ IM RHEIN",
    "gz": "GZ Buchegg",
@@ -1196,6 +1489,68 @@
    "description": "Tief im Rhein hüten die Rheintöchter ihren Zauberschatz, der Licht und Musik in die Unterwasserwelt bringt. Wer ihn raubt, ist zu Dunkelheit und Einsamkeit verdammt. Doch ein grummeliger Wüterich begehrt nur Gold und Macht. Weil ihn die fröhlichen Rheintöchter nicht mitspielen lassen, raubt er den Schatz, lebt fortan im Überfluss und errichtet sich eine prächtige Burg. Bald merkt er jedoch, dass ein Leben ohne Freunde, Sonnenstrahlen und den Gesang der Wassernixen leer bleibt. Schliesslich gelingt es den Rheintöchtern und dem Halbgott Logi mit List, den Schatz zurückzuholen – und am Ende sogar Frieden mit dem Wüterich zu schliessen.\nMusikalische Konzeption, Text und Inszenierung: Britta Glaser\nMit: Larissa Angelini, Sonja Leutwyler, Mirjam Fässler, Chasper Curò Mani, Daniel Schaerer und Musiker/innen der Oper Zürich",
    "image_url": "https://gz-zh.ch/app/uploads/sites/5/2026/09/image001.webp",
    "url": "https://gz-zh.ch/gz-buchegg/angebote/der-zauberschatz-im-rhein/"
+  },
+  {
+   "id": "13-10626",
+   "title": "Handpan Workshop und Dinner",
+   "gz": "GZ Oerlikon",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "17:00",
+     "end": "21:30"
+    }
+   ],
+   "categories": [
+    "Musik",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien"
+   ],
+   "schedule": "",
+   "location": "Atelier, UG",
+   "cost": "90 CHF pro Person (ohne Handpan – bitte eigenes Instrument in D Kurd oder D Amara/Celtic mitbringen, inklusive Abendessen)\n100 CHF (inklusive Handpan und Abendessen)",
+   "price_chf_min": 90.0,
+   "registration": true,
+   "notes": "Wichtige Infos zum Workshop:\n-Wir spielen in den Skalen D Kurd und D Amara/Celtic.\nEs besteht die Möglichkeit, für den Workshop kostengünstig eine Handpan zu mieten (siehe Eventfrog-Ticket).\nWer bereits eine kompatible Handpan besitzt, kann diese gerne mitbringen, in 440 Hz gestimmt.\n-Wir spielen gemeinsam, hören einander zu und lassen Raum für freien Ausdruck\n-In der Mitte des Workshops machen wir eine gemeinsame Pause. In dieser Zeit wird ein vegetarisches Abendessen serviert.",
+   "description": "Hast du Lust auf einen Abend voller Musik, Vibes und Verbindung?\nWir öffnen im GZ Oerlikon einen Raum für Klang, Rhythmus und Miteinander. Die Handpan ist ein Instrument, das direkt ins Herz geht – intuitiv, warm und verbindend. Genau dieses Gefühl wollen wir gemeinsam erleben. Der Workshop richtet sich an Anfänger:innen und Neugierige – es ist keine Vorerfahrung nötig.\nWir lernen die Grundlagen des Handpan-Spiels, spielen einfache Grooves und Melodien und kommen schnell ins gemeinsame Musizieren. Alles ohne Leistungsdruck, dafür mit Offenheit, Freude und gegenseitigem Zuhören.\nKurz zu mir\nIch spiele seit 6 Jahren Handpan. Dieses Instrument ist für mich nicht nur Musik, sondern pure Leidenschaft – ein lebendiges Feuer in mir. Ich freue mich sehr darauf, mein Wissen, meine Erfahrung und meine Begeisterung mit allen zu teilen, die sich von diesem besonderen Klang angezogen fühlen.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2026/02/handpan-1-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/handpan-workshop-dinner/"
+  },
+  {
+   "id": "13-12385",
+   "title": "Kinderkonzert: Billy & Benno",
+   "gz": "GZ Oerlikon",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": "16:00",
+     "end": "16:45"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Musik",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Platzzahl beschränkt. Gratistickets ab 30.11.26 um 12 Uhr im GZ Café erhältlich",
+   "location": "Saal, 1.OG",
+   "cost": "Eintritt gratis\nFreiwillige Kollekte für die Künstler*innen",
+   "price_chf_min": 0.0,
+   "registration": null,
+   "notes": "Für Familien und Kinder ab 3 Jahren, Kindergarten, 1. und 2. Klasse\nDas Konzert findet im Rahmen eines gesamtinstitutionellen Kinderkulturprojekts statt. Das Angebot richtet sich speziell an Kinder, die bisher wenig Zugang zu Kulturangeboten haben.",
+   "description": "Kinderkonzert Billy & Benno\nWenn Benno seine Stinkesocken auspackt, Elefanten zu Haustieren werden und Häuser aus Schokolade auftauchen, dann sind Billy und Benno im Haus und singen ihre tollen Kinderlieder!\nAn den Konzerten von Billy und Benno werden die Kinder ins Programm integriert – da wird gesungen, getanzt und gelacht was das Zeug hält! Keine Seltenheit, dass auch die Grossen begeistert mitmachen…\nBleibt nur zu hoffen, dass der müde Benno nicht wieder mitten im Konzert einschläft! Das erste Mal wäre es nicht….\nBilly und Benno – ein unvergessliches Konzertereignis für Kinder bis ca. 9 Jahre!\nwww.billyundbenno.ch",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2026/10/Pressefoto_Billy-und-Benno_2-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/kinderkonzert-billyundbenno/"
   },
   {
    "id": "5-725",
@@ -1254,6 +1609,128 @@
    "description": "Indoor-Spielplatz geschlossen – Dafür gibt’s tolle Veranstaltungen!\nLiebe kleine und grosse Gäste,\nan folgenden Tagen bleibt unser regulärer Indoor-Spielplatz-Betrieb im Jahr 2027 geschlossen, da wir Platz für besondere Anlässe schaffen:\nKinderflohmarkt: 27.1., 14.4., 16.6. und 15.9.2027\nKinderkleiderbörse: 30.3. bis 1.4.2027 sowie 28.9. bis 30.9.2027\nKinderkonzert: 23.6.2027\nGrittibänz-Backen 1.12.2027\nIhr seid natürlich herzlich eingeladen, an diesen Tagen für die jeweiligen Veranstaltungen vorbeizukommen! An allen anderen Tagen sind wir wie gewohnt zum Spielen für euch da.",
    "image_url": "https://gz-zh.ch/app/uploads/sites/2/2026/10/20260121_150138-1190x1190.webp",
    "url": "https://gz-zh.ch/gz-affoltern/angebote/indoor-spielplatz-2/"
+  },
+  {
+   "id": "16-11387",
+   "title": "Basteln für das Adventsfenster",
+   "gz": "GZ Seebach",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-16",
+     "start": "14:00",
+     "end": "16:30"
+    }
+   ],
+   "categories": [],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "GZ Seebach\nStandort Leutschenbach\nKurt-Früh Weg 2",
+   "cost": "gratis",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "Kinder ab 6 Jahren, jüngere in Begleitung",
+   "description": "Komm vorbei und bastle mit uns gemeinsam die Dekoration für das Adventsfenster in Leutschenbach. Eure Werke werden wir dann direkt aufhängen.\nAm Freitag, 18.12. um 18 Uhr wird das Adventsfenster eingeweiht\nund darf bis am 6. Januar bestaunt werden.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2026/11/IMG_0399-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/basteln-fuer-das-adventsfenster-2/"
+  },
+  {
+   "id": "13-10349",
+   "title": "Offenes Singen Donnerstag",
+   "gz": "GZ Oerlikon",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-17",
+     "start": "10:00",
+     "end": "10:30"
+    }
+   ],
+   "categories": [
+    "Bewegung/Tanz",
+    "Musik",
+    "Spiel"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "kinder"
+   ],
+   "schedule": "unregelmässige Daten. Bitte Webseite beachten.",
+   "location": "GZ Oerlikon\n1. Stock, Saal",
+   "cost": "CHF 5 pro Familie",
+   "price_chf_min": 5.0,
+   "registration": false,
+   "notes": "",
+   "description": "Wir singen, musizieren und bewegen uns gemeinsam. Für Bezugspersonen mit Kindern von 1.5 – 4 Jahre.\nOhne Anmeldung.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2026/01/DSC07119-1-1190x1080.webp",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/offenes-singen-donnerstag/"
+  },
+  {
+   "id": "2-8018",
+   "title": "Silvester-Basteln für Alle",
+   "gz": "GZ Affoltern",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-19",
+     "start": "13:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "",
+   "location": "GZ Affoltern\nBodenacker 25\n8046 Zürich\nEingang UG",
+   "cost": "CHF 9.00\nMit Kulturlegi: CHF 7.00\nGilt für jede Person, die etwas macht.",
+   "price_chf_min": 7.0,
+   "registration": false,
+   "notes": "An diesem Tag findet die offene Holzwerkstatt und das offene Atelier\nnicht\nstatt.",
+   "description": "Silvester-Basteln – Kreativ ins neue Jahr!\n3, 2, 1 … Prosit Neujahr!\nWir fiebern Silvester mit einem bunten Bastel-Nachmittag entgegen! An acht verschiedenen Bastelstationen könnt ihr kreativ werden und tolle Dinge gestalten.\nBastelt eure eigene Silvesterdekoration, Konfetti-Kanonen, Glücksbringer oder schreibt einen persönlichen Abschlussbrief für das vergangene Jahr. Für Gross und Klein ist etwas dabei!\nKommt allein, mit Freunden oder mit der Familie vorbei. Die Stationen dürft ihr in eurem eigenen Tempo ausprobieren. Ob ihr euch lediglich an einer Station versucht, oder gleich an mehreren, ist euch überlassen. Eure Kunstwerke dürft ihr anschliessend mit nach Hause nehmen.\nWir freuen uns auf eine fröhliche und kreative Zeit mit euch!",
+   "image_url": null,
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/silvester-basteln-fuer-alle/"
+  },
+  {
+   "id": "16-11315",
+   "title": "Seebacher Adventsfenster",
+   "gz": "GZ Seebach",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2026-12-23",
+     "start": "18:00",
+     "end": "20:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "seniorinnen"
+   ],
+   "schedule": "",
+   "location": "an unterschiedlichen Orten im Quartier",
+   "cost": "keine",
+   "price_chf_min": 0.0,
+   "registration": true,
+   "notes": "",
+   "description": "Am jeweiligen Datum im Dezember sind\num 18 Uh\nr alle herzlich eingeladen zu einem warmen Umtrunk draussen! Bis 6.Januar können wir die Fenster auf einem Abendspaziergang besichtigen. Das GZ Seebach und der Quartierverein Seebach wünschen viel Vergnügen beim Besuch der Adventsfenster. Bitte Tasse mitbringen!\nStandorte:\nDi 1 – QV Seebach, am Quartierweihnachtsbaum, Emil-Oberhänsli-Platz\nMi 2 – Lotty und Albert Frölich, Grubenackerstrasse 49\nDo 3 – GZ Seebach Provisorium, Hertensteinstrasse 20\nFr 4 – Verein Werchschüür, Rümlangstrasse 57\nSa 5 – Baugenossenschaft Glattal, Katzenbachstrasse 160\nSo 6 – Ida Spitzer, Seebacherstrasse 47, mit Konzert Panflötenchor\nMo 7 – Dimona Zihler, Rondel Bachtelweg 15\nDi 8 – Schule Buchwiesen, Elternforum, Schönauweg 15\nMi 9 – Gesundheitszentrum für das Alter Eichrain, Eichrainstrasse 20\nDo 10 – INTER Nationalhof, Schaffhauserstrasse 463, Singen mit Galotti`s\nFr 11 – Pflegewohngruppe Felsenrain, Neubrunnenstrasse 8\nSa 12 – Emily Hansen, Allmannstrasse 50\nSo 13 – Leia, Liana und Roger Leuch, Felsenrainstrasse 150\nMo 14 – Markus Dietz und Andrea Spiess, Höhenring 54\nDi 15 – Schulhaus Himmeri, Standort Staudenbühl, Himmeristrasse 57\nDi 15 – Schulhaus Buhn, Adventssingen, Maria Lourdes Kirche, 18 Uhr\nMi 16 – Christina Liner und Martina Sommerhalder, Aussendorfstrasse 14\nDo 17 – Lucie und René Kraft, Himmeristrasse 21\nFr 18 – GZ Seebach-Standort Leutschenbach, Kurt-Früh Weg 2\nSa 19 – QV-Waldweihnacht, Riedenholz, 17 Uhr\nSo 20 – Pflegewohngruppe Köschenrüti, Traktorenstrasse 4\nMo 21 – Hausgemeinschaft Buhnstrasse 1\nDi 22 – Kinderkrippe BAMBI, Bahnhaldenstrasse 10+12\nMi 23 – Claro Weltladen Seebach, Bahnhaldenstrasse 2, Seite Höhenring\n24+ 25 – Gottesdienste und Weihnachtsfeier Markuskirche, Höhenring 56\n24+ 25 – Gottesdienste und Weihnachtsfeier Kirche Maria Lourdes, Seebacherstr. 3",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2026/11/kranich17-stars-6850515-1-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/seebacher-adventsfenster/"
   },
   {
    "id": "5-955",
