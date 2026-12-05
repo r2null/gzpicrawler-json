@@ -1,0 +1,1436 @@
+{
+ "source": "https://gz-zh.ch",
+ "generated": "2026-12-05",
+ "window": {
+  "start": "2026-12-05",
+  "end": "2027-01-09"
+ },
+ "count": 32,
+ "offers": [
+  {
+   "id": "5-746",
+   "title": "Morgenfütterung",
+   "gz": "GZ Buchegg",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-07",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-11",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "09:00",
+     "end": "10:00"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "09:00",
+     "end": "10:00"
+    }
+   ],
+   "categories": [
+    "Tiere/Natur"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Mo, Fr und Sa um 9.00 Uhr\n(ausser in den Schulferien)\nAchtung, für die Morgenfütterung am Montag, ist der Anmeldeschluss am vorherigen Samstag um 16 Uhr!",
+   "location": "Stall\nGZ Buchegg\nBucheggstr. 93\n8057 Zürich",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": true,
+   "notes": "",
+   "description": "Besuchende können nach telefonischer Voranmeldung bei der Morgenfütterung der Tiere mithelfen.",
+   "image_url": null,
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/morgenfuetterung/"
+  },
+  {
+   "id": "2-152",
+   "title": "Indoor-Spielplatz",
+   "gz": "GZ Affoltern",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-06",
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-08",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-12",
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Spiel"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Di - Do 14:00 - 17:00 Uhr",
+   "location": "GZ Affoltern, grosser Saal\nBodenacker 25",
+   "cost": "Kostenlos",
+   "price_chf_min": 0.0,
+   "registration": true,
+   "notes": "An folgenden Tagen bleibt der reguläre Indoor-Spielplatz wegen Veranstaltungen geschlossen.\nKinderflohmarkt: 27.1., 14.4., 16.6., 15.9.2027\nKinderkleiderbörse: 30.3.–1.4. und 28.9.–30.9.2027\nKinderkonzert: 23.6.2027\nGrittibänz: 1.12.2027",
+   "description": "Suchst du mit deinen Kindern etwas Abwechslung? Platz zum Spielen und Austoben? Einen Ort, um neue Bekanntschaften zu schliessen?\nIn den Wintermonaten zwischen Herbstferien und Ostern wird unser grosser Saal regelmässig zum Indoor-Spielplatz für Kinder (bis ca. 7 Jahre) in Begleitung einer erwachsenen Bezugsperson.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2018/09/IMG_4354-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/indoor-spielplatz/"
+  },
+  {
+   "id": "16-5965",
+   "title": "Kerzenziehen im Landhus",
+   "gz": "GZ Seebach",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-06",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Treffs/Gruppen",
+    "Werken/Gestalten",
+    "Wissen/Beratung"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Landhus\nKatzenbachstrasse 4\n8052 Zürich",
+   "cost": "Preis nach Gewicht",
+   "price_chf_min": null,
+   "registration": false,
+   "notes": "",
+   "description": "Ob alleine, zu zweit oder mit der ganzen Familie – gestalte in entspannter Atmosphäre deine ganz persönliche Kerze. Als liebevolles Geschenk oder für dich selbst: Mit deiner selbstgemachten Kerze wird die Adventszeit noch stimmungsvoller.\nDie regulären Öffnungszeiten stehen allen Interessierten offen (Kinder in Begleitung). Bitte beachte, dass die Plätze begrenzt sind. Es kann daher zu Wartezeiten kommen – oder du schaust einfach an einem anderen Tag nochmals vorbei.\nDas Kerzenziehen findet im Landhus und nicht im Containerprovisorium statt.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2024/10/kerzenziehen01-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/kerzenziehen-2024/"
+  },
+  {
+   "id": "2-3131",
+   "title": "Kerzenziehen exklusiv",
+   "gz": "GZ Affoltern",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "start": "19:00",
+     "end": "22:00"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "19:00",
+     "end": "22:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder"
+   ],
+   "schedule": "Di, Do, Fr, Sa, So, 19:00-22:00 Uhr\nSa und So, 09:30-12:30 Uhr",
+   "location": "GZ Affoltern, Atelier und Holzwerkstatt, Eingang UG",
+   "cost": "Pauschale für Arrangement:\nCHF 140.00 exkl. gezogene Kerzen.\nDie Gruppe ist für sich selber verantwortlich.\nEs gibt einen Vertrag und eine obligatorische Sicherheitseinführung\n(02. oder 03.12.26, 18:00 Uhr).\nKerzen nach Gewicht:\nFarbiger Wachs CHF 3.50 pro 100g\nBienenwachs CHF 4.50 pro 100g\nBar oder Twint.\nAuf Bestellung: Glühwein und\nalkoholfreier Punsch.",
+   "price_chf_min": 3.5,
+   "registration": true,
+   "notes": "Für Familien, Geburtstage, Vereine, Firmen, Gruppen",
+   "description": "Der etwas andere Anlass mit Ihrem Verein, Arbeitskolleg*innen oder Freund*innen:\nDas stimmungsvolles Kerzenziehen ist an diesem Abend oder am Samstag/Sonntagmorgen exklusiv für Ihre Gruppe reserviert. Mit einem knisternden Feuer im Aussenraum und einem Gläschen Glühwein oder Punsch wird das Kerzenziehen zu einem unvergesslichen Adventserlebnis!\nUnser Angebot:\n• Gemütliches, gut eingerichtetes Atelier mit Bienenwachs und farbigem Wachs.\n• Stimmungsvolles Aussenplätzli mit Feuerschale/ Grill und Sitzkissen inkl. Feuerholz.\n• Getränke/Esswaren können mitgebracht werden. Geschirr ist vorhanden.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2021/10/Kerzenziehen-Exklusiv-25-Bild-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/kerzenziehen-exklusiv/"
+  },
+  {
+   "id": "5-2802",
+   "title": "Aufenthaltsraum-Musikstube",
+   "gz": "GZ Buchegg",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "11:00",
+     "end": "16:00"
+    },
+    {
+     "date": "2026-12-08",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-09",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-11",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "10:00",
+     "end": "17:30"
+    }
+   ],
+   "categories": [
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "Di-Fr 10:00-17:30 Uhr",
+   "location": "Aufenthaltsraum\nGZ Buchegg\nBuchegstr. 93\n8057 Zürich",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "Selbstbediente Kafi-Ecke ausserhalb der Café-Öffnungszeiten",
+   "description": "Aufenthaltsraum-«Musikstube»\nDer Aufenthaltsraum «Musikstube» ist ein unbetreuter Raum mit Tischen und Stühlen, welcher von Privatpersonen Di-Fr 10:00-17:30 Uhr kostenfrei genutzt werden darf.\nDirekt nebenan ist das\nSpielzimmer .\nAusserhalb der Café-Öffnungszeiten gibt es eine Kafi-Ecke zur Selbstbedienung (Bezahlung bar oder Twint).\nErwachsene Begleitpersonen sind für die Betreuung der Kinder, für Sauberkeit und Ordnung der Räume verantwortlich.\nIm Aufenthaltsraum findest du auch eine Regal voller Bücher, welche du unverbindlich mitnehmen oder ausleihen kannst.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2018/10/2018_Musikstube2-1-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/aufenthaltsraum-musikstube/"
+  },
+  {
+   "id": "5-7964",
+   "title": "GZ-Sonntag im Winterprogramm",
+   "gz": "GZ Buchegg",
+   "recurrence": "monthly",
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "11:00",
+     "end": "16:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Märkte/Börsen",
+    "Treffs/Gruppen",
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder"
+   ],
+   "schedule": "Sonntag 06.12.2026\n11.00-16.00 Uhr inkl. Zmittag",
+   "location": "GZ Buchegg\nBucheggstr. 93\n8057 Zürich",
+   "cost": "Verpflegung/ Snacks und Getränke im Café,\nfalls gewünscht",
+   "price_chf_min": null,
+   "registration": true,
+   "notes": "",
+   "description": "Detailprogramm\nmit Dezember-Specials:\nCafé\n11:00 – 16:00 Uhr: erfrischende Getränke, Kaffee und Kuchen und Mittagessen «es hätt solangs hätt».\nFeuerschale\nim Innenhof\nAtelier (Dezember-Special)\n11:00 – 17:00:\nKerzenziehen\nSaal (Dezember-Special)\n11:00-16:00:\nIndoor-Flohmarkt.\nFlohmarkt an dem Kindersachen verkauft und getauscht werden können. Ab 10:30 Uhr können die Flohmistände eingerichtet werden (ohne Voranmeldung). Es sind keine Tische vorhanden und es gibt Bodenmarkierungen. Bitte genügend Kleingeld mitbringen und den Anweisungen der GZ Mitarbeiterinnen folgen. Der Platz ist beschränkt, bei vielen Flohmarkt-Ständen gibt es um 13 Uhr einen Stand-Wechsel.\nSpiegelsaal und Spielgruppenraum\n11:30 – 16:00 Uhr:\n1-Elterntreff.\nFür Alleinerziehende, die unverbindlich andere alleinerziehende Eltern kennenlernen möchten, um sich auszutauschen und ggf. Pläne für gemeinsame Aktivitäten zu schmieden.\nSpielzimmer\n11:00 – 16:00: Ein Raum mit vielen Spielsachen, in dem auch neue Bekanntschaften oder Freundschaften entstehen können. Dieser Raum eignet sich für Kinder bis 6 Jahre in Begleitung erw. Bezugspersonen.\nAufenthaltsraum-Musikstube\n11:00 – 16:00: Ein offener Raum für alle mit Tischen und Stühlen und eine neben dem Spielzimmer.\nPavillon\n11:00 – 16:00:\nRepair Café.\nOb Kleidung, Spielsachen, Haushaltgeräte, kleine Möbel oder Computer: im Repair Café Buchegg können gemeinsam mit ehrenamtlichen Reparatur-Fachleuten kostenlos defekte Dinge repariert werden.",
+   "image_url": null,
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/gz-sonntag-winter/"
+  },
+  {
+   "id": "5-2184",
+   "title": "Spielzimmer",
+   "gz": "GZ Buchegg",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "11:00",
+     "end": "16:00"
+    },
+    {
+     "date": "2026-12-08",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-09",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-11",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "10:00",
+     "end": "17:30"
+    }
+   ],
+   "categories": [
+    "Spiel"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Di-Fr 10:00-17:30 Uhr\nSowie am GZ-Sonntag (1. Sonntag im Monat) 11:00-16:00 Uhr",
+   "location": "Parterre, neben Musikstube-Aufenthaltsraum\nGZ Buchegg\nBucheggstr. 93\n8057 Zürich",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "",
+   "description": "Das Spielzimmer ist ein Raum mit ganz vielen Spielsachen Duplos, Holzklötze, Brett- und Gesellschaftsspiele, Bilderbücher und vielem mehr, in dem auch neue Kontakte und Bekanntschaften geknüpft werden können.\nDer Raum eignet sich vor allem für Kinder bis 6 Jahren (in Begleitung erwachsener Bezugspersonen) und kann Di-Fr 10:00-17:30 Uhr kostenfrei und ohne Anmeldung von Privatpersonen genutzt werden.\nEs ist ein miteinander, und deshalb sind wir darauf angewiesen, dass alle Spielsachen, Bücher und alles andere nach Gebrauch wieder verräumt wird, damit es für alle Kinder und Erwachsene Spiel und Spass ist. Für die Betreuung der Kinder sind die erwachsenen Begleitpersonen verantwortlich.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2020/01/2019_Kindertraum2-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/spielzimmer/"
+  },
+  {
+   "id": "5-2159",
+   "title": "1-Elterntreff (Alleinerziehende)",
+   "gz": "GZ Buchegg",
+   "recurrence": "monthly",
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "11:30",
+     "end": "16:00"
+    }
+   ],
+   "categories": [
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "7. Dezember\n2026:\n1. Februar/März\n(im April findet kein GZ Sonntag statt)\n3. Mai\n7. Juni\n5. Juli\n(Sommerferien)\n6. September\n4. Oktober\n1. November\n6. Dezember",
+   "location": "Im Spiegelsaal und Spielgruppenraum und bei schönem Wetter im Innenhof",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "Ansprechpartnerin aus dem Quartier\nDragana Batista\n[siehe Website]",
+   "description": "Du bist alleinerziehend und möchtest unverbindlich andere alleinerziehende Eltern kennen lernen?\nDann bist du herzlich zu unserem Treff eingeladen.\nWas der 1-Elterntreff bietet:\nRegelmässige Treffen mit Aktivitäten + gemeinsamem Mittagessen (am\nGZ-Sonntag\n)\nAustausch (What’s App Gruppe mit Eventinfos, Planung gemeinsamer Ausflüge, persönliche Anliegen)\nGratisladen\nBei trocken und sonnigen Wetter sind wir im Innenhof und im Park, in dem es einen Sandkasten, Rutschbahnen und vieles mehr hat.\nFalls es kalt und regnerisch ist, finden wir im Spiegelsaal (beim Innenhof) einen trockenen Rückzugsort. Dort können die kleineren Kinder auch einen Mittagsschlaf machen. Die Cafeteria ist geöffnet und bietet feine Getränke und ein Mittagsmenü zu einem fairen Preis an. Der 1- Elterntreff organisiert zusätzlich eine Verpflegungsmöglichkeit für Treffteilnehmer*innen.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2020/01/1-Eltern-Treff-e1578670292720-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/1-elterntreff/"
+  },
+  {
+   "id": "13-1822",
+   "title": "SonntagzOerlikon",
+   "gz": "GZ Oerlikon",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "14:00",
+     "end": "18:00"
+    },
+    {
+     "date": "2026-12-13",
+     "start": "14:00",
+     "end": "18:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Spiel",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "",
+   "location": "Café und Indoor-Spielplatz, EG",
+   "cost": "",
+   "price_chf_min": null,
+   "registration": false,
+   "notes": "",
+   "description": "Bei Kaffee und Kuchen Freunde treffen, zusammen mit anderen Kindern im Innenspielplatz spielen oder einfach sein…\nGeniessen Sie mit Ihrer Familie den Sonntagnachmittag bei uns im GZ Oerlikon.\nVon Ende Oktober bis Mitte März öffnet das Café und der Indoor-Spielplatz auch am Sonntag.\nManchmal gibt es zusätzlich ein Kinderkultur-Anlass, Kino oder saisonale Angebote.\nWeiter Infos dazu finden Sie unter\nProgramm\n.\n*Während dem Kerzenziehen von 21.11.-06.12.26 ist das Café geöffnet, aber der Indoor-Spielplatz geschlossen.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2020/12/SonntagzOerlikon-scaled-e1789139339778-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/sonntagzoerlikon-2/"
+  },
+  {
+   "id": "5-5998",
+   "title": "Kerzenziehen für Schulklassen",
+   "gz": "GZ Buchegg",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-07",
+     "start": "09:30",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-08",
+     "start": "09:30",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "09:30",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "09:30",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Treffs/Gruppen",
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "jugendliche",
+    "kinder"
+   ],
+   "schedule": "Montags und Dienstags\nWählen Sie einen Zeit Fenster aus:\n9.30-11.30 Uhr\n10.00-12.00 Uhr\n13.00-15.00 Uhr\n13.30-15.30 Uhr\n15.00-17.00 Uhr",
+   "location": "Atelier GZ Buchegg\nBucheggstrasse 93\n8057 Zürich",
+   "cost": "Einen Docht (Kerze) ist CHF 4.00 für 100g, in 25g Schritte kommt CHF 1.00 dazu.\nDie Kinder können immer dazwischen das Gewicht kontrollieren.",
+   "price_chf_min": 1.0,
+   "registration": true,
+   "notes": "Dieses Angebot gilt für Schulklassen und / oder grosse Gruppen ab 12 Personen.\nKleinere Gruppen können sich für die Nachmittage Mi-So Plätze reservieren.",
+   "description": "Kommen Sie mit ihrer Schulklasse ins GZ Buchegg und ziehen Sie ihre Kerzen mit den Kindern.\nDamit sie pünktlich beginnen können, empfangen öffnen wir 10 min vor dem Termin die Türen.\nRechnen sie auch am Schluss nochmals 15 min ein, um abzurechnen und alles zu Verpacken.\nBezahlung per Twint oder in bar. (keine Rechnung)\nBei Fragen oder Wünschen, erreichen Sie mich am besten per Mail: [siehe Website]",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2018/11/DSC_0116-e1541435087835-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/kerzenziehen-fuer-schulklassen/"
+  },
+  {
+   "id": "13-5316",
+   "title": "Indoor-Spielplatz",
+   "gz": "GZ Oerlikon",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-07",
+     "start": "13:30",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-08",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-09",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-11",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-13",
+     "start": "14:00",
+     "end": "18:00"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "13:30",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "09:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Bewegung/Tanz",
+    "Spiel",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "GZ Oerlikon, EG",
+   "cost": "Kostenlos",
+   "price_chf_min": 0.0,
+   "registration": null,
+   "notes": "",
+   "description": "Der Indoorspielplatz ist bestens mit allerlei Spielgeräten ausgerüstet und bietet mit seinen Kletter- und Fahrgeräten eine abwechslungsreiche Alternative zum eigenen Spielzimmer.\nMacht das Wetter deinem Outdoor-Vorhaben einen Strich durch die Rechnung? Dann ist der Indoorspielplatz eine wunderbare Lösung um sich ein wenig auszutoben. Schlösser, Brücken und Türme mit grossen Legos bauen, klettern und rutschen — alles was die Bewegungs- und Spiellust stillt ist für die Kinder bis 5 Jahre da.\nDu kannst einfach OHNE Voranmeldung vorbei kommen und den Spielplatz nutzen.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2023/01/IMG_20230210_151106-01-1190x1190.jpeg",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/indoor-spielplatz/"
+  },
+  {
+   "id": "16-1063",
+   "title": "SpielRaum Seebach",
+   "gz": "GZ Seebach",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-07",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-08",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-11",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Spiel",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "SpielRaum Hertenstein\nGZ-Provisorium\nHertensteinstrasse 20\n8052 Zürich",
+   "cost": "Freiwilliger Unkostenbeitrag",
+   "price_chf_min": null,
+   "registration": false,
+   "notes": "",
+   "description": "Für Kinder bis ca. 6 Jahre in Begleitung\nIm SpielRaum treffen sich Mütter, Väter, Gross-\nmütter, Nannies, usw. mit Kindern zum Spielen, Werkeln, Plaudern und Austauschen.\nHerzlich willkommen!",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2023/10/DSCF6325-2-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/spielraum-seebach-2/"
+  },
+  {
+   "id": "2-6790",
+   "title": "Kinderzirkus Robinson",
+   "gz": "GZ Affoltern",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-07",
+     "start": "16:10",
+     "end": "17:30"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "16:10",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "16:10",
+     "end": "17:30"
+    }
+   ],
+   "categories": [
+    "Bewegung/Tanz"
+   ],
+   "target_groups": [
+    "kinder"
+   ],
+   "schedule": "Mo, 16:10–17:30 Uhr\nausser Schulferien",
+   "location": "GZ Affoltern, Bodenacker 25, Saal EG",
+   "cost": "Sommersemester Kindergarten\nMärz – Juli\nCHF 361.00\nWintersemester Kindergarten\nAugust – Februar\nCHF 465.00\nSommersemester Unterstufe\nMärz – Juli\nCHF 493.00\nWintersemester Unterstufe\nAugust – Februar\nCHF 625.00",
+   "price_chf_min": 361.0,
+   "registration": true,
+   "notes": "Instagram",
+   "description": "Die Kurse richten sich an Kinder des 1. und 2. Kindergartenjahres oder der 1. bis 3. Unterstufe. In Gruppen von bis zu 12 Kindern werden die Kinder spielerisch und altersgerecht an unterschiedliche artistische Disziplinen herangeführt. Fokus ist Balance und Akrobatik (ohne Luft). Die Kinder stärken ihre Balancefähigkeit und ihre Beweglichkeit, bauen durch das Training Kraft und Körperspannung auf und steigern ihre Koordinations- und Konzentrationsfähigkeit.Jede Lektion beginnt mit einem spielerischen Aufwärmen, danach wird in die Zirkusdisziplinen eingetaucht. Unter sorgfältiger, professioneller Anleitung lernen die Kinder die eigenen Fähigkeiten kennen. Es wird ohne Leistungsdruck gearbeitet. Vorkenntnisse sind nicht nötig. Wichtigstes Moment ist die Freude an Bewegung.Der Kurs wird alternierend mit einer Vorführung abgeschlossen, an der die Kinder ihren Eltern und Freund:innen das Geübte zeigen, oder mit einem offenen Training, an dem die Kinder ihren Eltern einen Einblick in das Zirkustraining geben.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2026/02/MG_3791-Verbessert-NR-2-Kopie-777-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/kinderzirkus-robinson/"
+  },
+  {
+   "id": "2-6418",
+   "title": "Offenes Spielzimmer",
+   "gz": "GZ Affoltern",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "09:30",
+     "end": "12:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "09:30",
+     "end": "12:00"
+    }
+   ],
+   "categories": [
+    "Spiel",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "kinder"
+   ],
+   "schedule": "Mittwoch, 9:30–12:00 Uhr ausser Schulferien und Feiertage\nFür Vorschulkinder mit Begleitperson",
+   "location": "GZ Affoltern, Bodenacker 25, 8046 Zürich\nClubraum 2 EG",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "Am 09.09., 28.10. und 09.12.2026 findet das\nVorlesen im Spielzimmer\nvon 10-10.30 Uhr statt.",
+   "description": "Mit anderen Kindern die Welt entdecken!\nIm Offenen Spielzimmer erleben Kinder gemeinsam Spiel, Bewegung und Fantasie. Sie entdecken die Welt mit altersgerechtem Spielmaterial und lernen voneinander – ganz spielerisch.\nBegleitpersonen wie Eltern, Grosseltern oder Betreuungspersonen können sich währenddessen austauschen und ihre Kontakte pflegen.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2025/09/1000001610-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/offenes-spielzimmer/"
+  },
+  {
+   "id": "13-3515",
+   "title": "Playball Watch Me Play",
+   "gz": "GZ Oerlikon",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "10:45",
+     "end": "11:30"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "10:45",
+     "end": "11:30"
+    }
+   ],
+   "categories": [
+    "Bewegung/Tanz",
+    "Spiel",
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Gruppenraum, 2. OG",
+   "cost": "Nachfragen bei Byron McGaw",
+   "price_chf_min": null,
+   "registration": true,
+   "notes": "Kurssprache Deutsch und Englisch\nAges 3-5 – Watch Me Play Program",
+   "description": "Playball is the leading children’s sports program in Switzerland. We teach children from the\nages 2-4 years old. The classes teach children fundamental ball skills and how to cooperate in\na group. The program has been running for the last 30 years and was created by sports\nprofessionals, teachers, and doctors. Sports like tennis, football, hockey, basketball, and\nbaseball have been combined to give each child the ability to experience as many different\nsports as possible. All our equipment is designed for young children and for indoor and\noutdoor usage. The coaches are all trained and follow a set sports program for each group.\nPlayball ist das führende Sportprogramm für Kinder in der Schweiz. Wir unterrichten Kinder\nzwischen 2 bis 4 Jahren. Die Kinder lernen in den Lektionen grundlegende Ballfertigkeiten\nsowie das Spielen in der Gruppe. Das Programm gibt es seit 30 Jahren und wurde von\nSportlern, Lehrern und Ärzten entwickelt. Sportarten wie Tennis, Fussball, Hockey\nBasketball und Baseball wurden kombiniert, um jedem Kind die Chance zu geben, so viele\nSportarten wie möglich zu entdecken.\nhttp://www.facebook.com/switzerlandplayball/",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2021/03/4-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/playball-2/"
+  },
+  {
+   "id": "2-7757",
+   "title": "Lust auf Pause",
+   "gz": "GZ Affoltern",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "12:00",
+     "end": "14:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "12:00",
+     "end": "14:00"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "12:00",
+     "end": "14:00"
+    }
+   ],
+   "categories": [
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "",
+   "location": "GZ Affoltern\nKafi-Treff\nEG",
+   "cost": "Kostenlos",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "Mikrowelle und Geschirr stehen zur Verfügung.\nSelbstbedienung ist offen.",
+   "description": "Deine Mittagspause am Mittwoch bei uns im GZ\nOb du dein mitgebrachtes Zmittag essen, am Laptop arbeiten, in einem Buch schmökern, zeichnen, spielen oder einfach entspannen möchtest: Bei uns findest du Platz für deine Pause.\nKomm vorbei, nutze den Raum auf deine Art und triff Menschen aus dem Quartier.\nWir freuen uns auf dich!",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2026/10/Bild-fuer-Flyer-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/lust-auf-pause/"
+  },
+  {
+   "id": "13-5079",
+   "title": "Weihnachtsgeschenke-Werkstatt",
+   "gz": "GZ Oerlikon",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "13:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "kinder"
+   ],
+   "schedule": "An zwei Mittwochnachmittagen",
+   "location": "Saal, 1. OG",
+   "cost": "CHF 5.00-20.00 pro Geschenk",
+   "price_chf_min": 5.0,
+   "registration": false,
+   "notes": "Kinder unter 10 Jahren in Begleitung",
+   "description": "Mit deiner Kreativität und unserem Material kreierst du einmalige Geschenke für deine Arbeitskollegin, Götti, Mami, Nachbar oder Oma! Es werden von uns vorbereite Geschenkideen umgesetzt. Du darfst die Geschenke im Anschluss mit schönem eventuell sogar selbst gestaltetem Recyclingpapier einpacken.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2022/10/1-1024x1190.png",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/weihnachtsgeschenke-werkstatt-2/"
+  },
+  {
+   "id": "13-793",
+   "title": "Malwerkstatt Farbpunkt",
+   "gz": "GZ Oerlikon",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "13:30",
+     "end": "14:30"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "13:30",
+     "end": "14:30"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "kinder"
+   ],
+   "schedule": "Mittwoch, 13:30 - 14:30 Uhr",
+   "location": "GZ Oerlikon\nSpielraum, 2.OG",
+   "cost": "Auf Nachfrage",
+   "price_chf_min": null,
+   "registration": true,
+   "notes": "Für Kinder ab 4 Jahren",
+   "description": "In der Malwerkstatt Farbpunkt warten viele Farben, glitschiger Kleister, diverse Pinsel und grosse Papierbogen auf malbegeisterte Kinderhände.\nBestätigte Anmeldung erforderlich, da Platzzahl beschränkt.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2018/10/malatelier-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/malwerkstatt-farbpunkt/"
+  },
+  {
+   "id": "13-2872",
+   "title": "Tüftel-Werkstatt",
+   "gz": "GZ Oerlikon",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "kinder"
+   ],
+   "schedule": "Mittwoch, 14:00-17:00 Uhr\nausser in den Schulferien",
+   "location": "GZ Oerlikon\nWerkstatt UG",
+   "cost": "CHF 5.00 + Materialverbrauch/\nje nach Projekt",
+   "price_chf_min": 5.0,
+   "registration": false,
+   "notes": "Für alle ab 9 Jahren",
+   "description": "Schwebt dir ein verrücktes Bastelprojekt vor? Oder du möchtest einfach etwas tüfteln?\nBei uns in der Tüftel-Werkstatt bieten wir dir einen Raum und diverse Materialien, um an deinen Ideen zu arbeiten. Tauche in die Werkstatt ein und lass deiner Kreativität freien lauf! Federn, Glitzer, Leim, Stoff, Styropor, Holz, Papier, Glas und vieles mehr warten auf dich.\nPS: Habt ihr Bastelmaterial oder Recycling-Materialien zuhause, welche sonst weggeworfen werden? z.B. : Deckel von Flaschen (gewaschen), Korken, Holzstücke, leere & saubere Tetrapack, Stoffbänder etc., dann dürft ihr diese gerne in die Werkstatt mitbringen!",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2020/09/DSCF1573-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/tueftel-werkstatt/"
+  },
+  {
+   "id": "16-2443",
+   "title": "Indoorspielplatz",
+   "gz": "GZ Seebach",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Spiel"
+   ],
+   "target_groups": [
+    "kinder"
+   ],
+   "schedule": "In den Sommermonaten kann der Indoorspielplatz auf Anfrage aufgebaut und geöffnet werden. In den Wintermonaten ist er regelmässig geöffnet.",
+   "location": "GZ-Provisorium, Saal\nHertensteinstrasse 20\n8052 Zürich",
+   "cost": "Freiwilliger Unkostenbeitrag",
+   "price_chf_min": null,
+   "registration": null,
+   "notes": "Wir haben zwei Räume in denen Kinder spielen können. Im Gegensatz zu unserem Indoorspielplatz (ab ca. 5 Jahren) ist für Kinder bis ca. 6 Jahre unser\nSpielRaum\ngeeignet.",
+   "description": "Offener Treffpunkt für Kinder von ca. 5 bis 12 Jahren mit ihren Eltern. Hier haben Kinder Platz zum Spielen und Herumtollen. Spielgeräte und -sachen sind vorhanden und werden selbstständig genommen und wieder aufgeräumt.\nDer Indoorspielplatz wird nicht durch uns betreut. Eltern begleiten ihre Kinder in den Indoorspielplatz. Wenn ältere Kinder alleine den Raum besuchen dürfen, bringen sie von den Eltern eine Einverständniserklärung mit, auf der der Notfallkontakt inklusive Telefonnummer notiert ist. Wir danken für ihr Verständnis.\nIn den Sommermonaten kann der Indoorspielplatz auf Anfrage aufgebaut und geöffnet werden. In den Wintermonaten ist er regelmässig geöffnet.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2021/01/DSCF6447-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/indoorspielplatz-2/"
+  },
+  {
+   "id": "16-7110",
+   "title": "Kinderatelier Leutschenbach",
+   "gz": "GZ Seebach",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-09",
+     "start": "14:00",
+     "end": "16:30"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Für Kinder ab 6 Jahren, jüngere Kinder in Begleitung",
+   "location": "Standort Leutschenbach\nKurt-Früh Weg 2",
+   "cost": "Materialkostenbeitrag\n2.- bis 5.-",
+   "price_chf_min": 2.0,
+   "registration": false,
+   "notes": "",
+   "description": "Das Kinderatelier in Leutschenbach richtet sich an Kinder ab 6 Jahren (jüngere in Begleitung), die sich gerne kreativ ausleben oder etwas Neues ausprobieren möchten. Du musst dich nicht anmelden. Komm einfach vorbei und lass dich überraschen!",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/16/2025/05/IMG_4508-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-seebach/angebote/kinderatelier-in-leutschenbach/"
+  },
+  {
+   "id": "13-820",
+   "title": "De chli Pinsel",
+   "gz": "GZ Oerlikon",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-10",
+     "start": "09:30",
+     "end": "11:30"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "09:30",
+     "end": "11:30"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Gruppenraum, 2. Stock",
+   "cost": "CHF 3.00 pro Bild / CHF 1.00 Recycle",
+   "price_chf_min": 1.0,
+   "registration": null,
+   "notes": "",
+   "description": "Willkommen in der Welt der Kreativität! Offene Malwerkstatt für Kinder ab 18 Monaten bis Kindergartenalter mit Begleitung. Malhemden sind vorhanden, die Farben sind ungiftig und leicht auszuwaschen. Es ist keine Anmeldung erforderlich\n.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2019/05/DSC00257-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/de-chli-pinsel-2/"
+  },
+  {
+   "id": "2-7102",
+   "title": "Tüftel-Zwerge",
+   "gz": "GZ Affoltern",
+   "recurrence": "biweekly",
+   "dates": [
+    {
+     "date": "2026-12-11",
+     "start": "14:00",
+     "end": "16:00"
+    }
+   ],
+   "categories": [
+    "Treffs/Gruppen"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Jeden 2. Freitag, 14:00–16:00 Uhr, ohne Schulferien",
+   "location": "GZ Affoltern, Bodenacker 25, Clubraum 2",
+   "cost": "CHF 10.00 pro Nachmittag und Kind\nzusätzlicher Kostenbeitrag\n+ CHF 4.00 für Material, wenn Begleitperson mitbasteln möchte.\nKulturlegi nach Absprache 1/2 Preis",
+   "price_chf_min": 4.0,
+   "registration": false,
+   "notes": "Zvieri kann auf Wunsch selbst mitgebracht werden.",
+   "description": "Die Tüftelzwerge sind eine kreative Spielgruppe, in der Kinder mit allen Sinnen entdecken, ausprobieren und ihrer Fantasie freien Lauf lassen dürfen – ganz in ihrem eigenen Tempo. Ohne Leistungsdruck, dafür mit viel Freude, Neugier und Raum zum Staunen, wird gemeinsam gestaltet, gefühlt und erforscht.\nVielfältige Materialien und inspirierende Impulse laden dazu ein, Fantasie und Selbstvertrauen spielerisch zu entfalten. Eine liebevoll gestaltete Erzählzeit ergänzt das Angebot und unterstützt spielerisch die Sprachentwicklung.\nDie Spielgruppe Tüftelzwerge ist ein Angebot für Kinder im Alter von 2.5 bis 4 Jahren zusammen mit je einer Begleitperson.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2026/05/Logo-Tueftelzwerge-2.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/tueftelzwerge/"
+  },
+  {
+   "id": "2-7671",
+   "title": "Kreativer Kindertanz",
+   "gz": "GZ Affoltern",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2026-12-11",
+     "start": "14:30",
+     "end": "15:20"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "14:30",
+     "end": "15:20"
+    }
+   ],
+   "categories": [
+    "Bewegung/Tanz"
+   ],
+   "target_groups": [
+    "kinder"
+   ],
+   "schedule": "Fr, 14:30-15:20 Uhr\nFür Kinder von 3-5 Jahren",
+   "location": "GZ Affoltern, Bodenacker 25, Spiegelsaal",
+   "cost": "CHF 19.00 pro Lektion,\nals Kurs buchbar\nKulturlegi nach Absprache 1/2 Preis\nSchnupperstunde kostenlos,\nEinstieg jederzeit möglich",
+   "price_chf_min": 19.0,
+   "registration": true,
+   "notes": "Für Kinder von 3-5 Jahren",
+   "description": "D\nance & Bloom – spielerisch die Welt des Tanzes entdecken (3-5 Jahre)\nMit Musik, Fantasie und Freude an Bewegung entdecken die Kinder von 3-5 Jahren spielerisch die Welt des Tanzes. Gezielte Bewegungsübungen, fantasievolle Bewegungsreisen und kleine Choreografien fördern Rhythmusgefühl, Körperwahrnehmung und Selbstvertrauen. Dabei bleibt viel Raum für eigene Ideen, freies Tanzen und die Freude an der gemeinsamen Bewegung.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2026/10/Bild_Web_Dance-Bloom-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/dance-bloom/"
+  },
+  {
+   "id": "5-12842",
+   "title": "DER ZAUBERSCHATZ IM RHEIN",
+   "gz": "GZ Buchegg",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "15:30",
+     "end": "16:30"
+    },
+    {
+     "date": "2026-12-13",
+     "start": "15:30",
+     "end": "16:30"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "15:30",
+     "end": "16:30"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "11:00",
+     "end": "12:00"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Musik",
+    "Theater"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Grosser Saal\nGZ Buchegg\nBucheggstrasse 93\n8057 Zürich",
+   "cost": "18CHF\nper Vorverkauf",
+   "price_chf_min": 18.0,
+   "registration": true,
+   "notes": "Sprache: Deutsch\nDauer: 65 Minuten\nAlter: ab 4 Jahren",
+   "description": "Tief im Rhein hüten die Rheintöchter ihren Zauberschatz, der Licht und Musik in die Unterwasserwelt bringt. Wer ihn raubt, ist zu Dunkelheit und Einsamkeit verdammt. Doch ein grummeliger Wüterich begehrt nur Gold und Macht. Weil ihn die fröhlichen Rheintöchter nicht mitspielen lassen, raubt er den Schatz, lebt fortan im Überfluss und errichtet sich eine prächtige Burg. Bald merkt er jedoch, dass ein Leben ohne Freunde, Sonnenstrahlen und den Gesang der Wassernixen leer bleibt. Schliesslich gelingt es den Rheintöchtern und dem Halbgott Logi mit List, den Schatz zurückzuholen – und am Ende sogar Frieden mit dem Wüterich zu schliessen.\nMusikalische Konzeption, Text und Inszenierung: Britta Glaser\nMit: Larissa Angelini, Sonja Leutwyler, Mirjam Fässler, Chasper Curò Mani, Daniel Schaerer und Musiker/innen der Oper Zürich",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2026/09/image001.webp",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/der-zauberschatz-im-rhein/"
+  },
+  {
+   "id": "5-725",
+   "title": "Kindercoiffeuse",
+   "gz": "GZ Buchegg",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-15",
+     "start": "14:30",
+     "end": "17:30"
+    }
+   ],
+   "categories": [
+    "Events"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "Für alle kommenden Termine\noben auf \"Alle Daten anzeigen\" klicken!",
+   "location": "Aufenthaltsraum \"Musikstube\"\nGZ Buchegg\nBucheggstr. 93\n8057 Zürich",
+   "cost": "Schnitt zwischen\nCHF 10.00 bis 25.00,\nje nach Aufwand.",
+   "price_chf_min": 10.0,
+   "registration": true,
+   "notes": "",
+   "description": "Kinder können sich hier im GZ in umkomplizierter Umgebung die Haare nachschneiden oder einen neuen Haarschnitt verpassen lassen.\nWir freuen uns auf Ihren Besuch!",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2021/04/a-front-view-little-hairdresser-adorable-kid-in-black-cape-posing-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/kindercoiffeuse/"
+  },
+  {
+   "id": "2-7636",
+   "title": "Indoor-Spielplatz",
+   "gz": "GZ Affoltern",
+   "recurrence": "multiple",
+   "dates": [
+    {
+     "date": "2026-12-16",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Spiel"
+   ],
+   "target_groups": [
+    "familien",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "GZ Affoltern, grosser Saal\nBodenacker 25",
+   "cost": "Kostenlos",
+   "price_chf_min": 0.0,
+   "registration": true,
+   "notes": "",
+   "description": "Indoor-Spielplatz geschlossen – Dafür gibt’s tolle Veranstaltungen!\nLiebe kleine und grosse Gäste,\nan folgenden Tagen bleibt unser regulärer Indoor-Spielplatz-Betrieb im Jahr 2027 geschlossen, da wir Platz für besondere Anlässe schaffen:\nKinderflohmarkt: 27.1., 14.4., 16.6. und 15.9.2027\nKinderkleiderbörse: 30.3. bis 1.4.2027 sowie 28.9. bis 30.9.2027\nKinderkonzert: 23.6.2027\nGrittibänz-Backen 1.12.2027\nIhr seid natürlich herzlich eingeladen, an diesen Tagen für die jeweiligen Veranstaltungen vorbeizukommen! An allen anderen Tagen sind wir wie gewohnt zum Spielen für euch da.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2026/10/20260121_150138-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/indoor-spielplatz-2/"
+  },
+  {
+   "id": "5-955",
+   "title": "Tischbomben-Basteln",
+   "gz": "GZ Buchegg",
+   "recurrence": "multiday",
+   "dates": [
+    {
+     "date": "2026-12-27",
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "13:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Ferienangebote",
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder"
+   ],
+   "schedule": "",
+   "location": "Im grossen Saal",
+   "cost": "CHF 13.00/17.00 (kleine/grosse Tischbombe)\nMit der Kulturlegi je CHF 05.00 Rabatt.",
+   "price_chf_min": 5.0,
+   "registration": true,
+   "notes": "",
+   "description": "Ende des Jahres 2026 findet wieder das legendäre Dekorieren und Befüllen von Tischbomben statt. Bastelmaterial für das kreative Dekorieren der Tischbomben ist vorhanden. Zum befüllen kannst du auch gerne eigene Sachen (nicht zu schwer) wie Süssigkeiten mitbringen. Für Kinder, Jugendliche und Erwachsene.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2018/11/Tischbombe3-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-buchegg/angebote/tischbomben-basteln/"
+  },
+  {
+   "id": "2-1410",
+   "title": "Offene Holzwerkstatt",
+   "gz": "GZ Affoltern",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2027-01-06",
+     "start": "14:00",
+     "end": "18:00"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "13:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "Mi, 14:00–18:00 Uhr\nSa, 13:00–17:00 Uhr\nohne Schulferien und besondere Events",
+   "location": "GZ Affoltern, Bodenacker 25, Holzwerkstatt, UG",
+   "cost": "Eintritt:\nWerkbatze CHF 3.00 pro Person*\nMaterial wird separat verrechnet\nHandmaschinen: CHF 10.00/h\nStationärmaschinen: CHF 15.00/h\n*Vom Werkbatzen ausgenommen sind Besucher*innen die lediglich ihre Kinder begleiten und den Werkbereich nicht aktiv mitnutzen. Mit Kulturlegi 50 % auf Werkbatze und Maschinenstunden",
+   "price_chf_min": 3.0,
+   "registration": true,
+   "notes": "Während den Schulferien und Feiertagen ist die Holzwerkstatt geschlossen.",
+   "description": "Hast du ein anstehendes Projekt, eine Idee, etwas zu bauen oder zu schreinern, ein altes Möbel zum Restaurieren? Du bist ein DIY-Fan und brauchst aber Platz? Dann bist du in der Werkstatt am richtigen Ort! Egal wer du bist und woher du kommst, das handwerkliche Tun verbindet! Egal ob gross oder klein, ob du die Nägel noch krumm einschlägst oder schon auf hohem Niveau schreinerst, der Spass, das Gestalten und das Experimentieren mit Holz und anderen Materialien stehen im Zentrum. In der Werkstatt findest du alle nötigen Werkzeuge für die Holzbearbeitung. Für Erwachsene bieten wir eine solide Ausrüstung an Hand- und Stationärmaschinen an. Natürlich steht dir immer ein kompetentes Fachteam für deine Fragen und die Maschineneinführungen zur Seite.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2019/12/Holz2.jpg",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/offene-holzwerkstatt/"
+  },
+  {
+   "id": "2-1757",
+   "title": "Offenes Atelier",
+   "gz": "GZ Affoltern",
+   "recurrence": "weekly",
+   "dates": [
+    {
+     "date": "2027-01-06",
+     "start": "14:00",
+     "end": "18:00"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "13:00",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Werken/Gestalten"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "Mi, 14:00-18:00 Uhr\nSa, 13:00-17:00 Uhr\nohne Schulferien und besondere Events",
+   "location": "GZ Affoltern, Bodenacker 25,\nAtelier UG",
+   "cost": "Eintritt:\n\"Werkbatze\" CHF 3.00 pro Person*\nMaterial wird separat verrechnet\nMaschinenstunden: CHF 10.00\n*Vom Werkbatzen ausgenommen sind Besucher*innen die lediglich ihre Kinder begleiten und den Werkbereich nicht aktiv mitnutzen. Mit Kulturlegi 50 % auf Werkbatze und Maschinenstunden",
+   "price_chf_min": 3.0,
+   "registration": null,
+   "notes": "Während den Schulferien und Feiertagen ist das Atelier geschlossen.",
+   "description": "Das Atelier wartet mit vielen Materialien wie Ton, Papier und Papiermaché, Textilien, Farbe, Leder usw. auf deinen Besuch. Du bekommst Anleitung und Hilfe bei der Ausführung deiner Arbeiten, lernst den Umgang mit Materialien und handwerkliche Techniken. Kommt vorbei und verwirklicht eure eigenen Ideen!\nWir haben auch Nähmaschinen. Hast du seit Langem ein Nähprojekt? Hast du etwas angefangen und es wartet einfach im Schrank? Hier kannst du es weiter bearbeiten.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2020/07/Atelier-def-1190x1190.jpg",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/offenes-atelier/"
+  },
+  {
+   "id": "2-1360",
+   "title": "Kinder-Coiffeuse",
+   "gz": "GZ Affoltern",
+   "recurrence": "monthly",
+   "dates": [
+    {
+     "date": "2027-01-06",
+     "start": "15:15",
+     "end": "17:00"
+    }
+   ],
+   "categories": [
+    "Events"
+   ],
+   "target_groups": [
+    "jugendliche",
+    "kinder"
+   ],
+   "schedule": "Jeden 1. Mittwoch im Monat, ohne Schulferien, 15:15 bis 17:00 Uhr",
+   "location": "GZ Affoltern, Bodenacker 25, Garderobe EG",
+   "cost": "Haarschnitt Fr. 25.-\nFransen Fr. 5.-",
+   "price_chf_min": 5.0,
+   "registration": true,
+   "notes": "Gut zu wissen:\nFür Kinder & Teens\nFür Termine ausserhalb der Öffnungszeiten melden Sie sich bitte telefonisch oder per Nachricht bei SESUN COIFFRURE.",
+   "description": "Ob frech, cool oder klassisch – im GZ bekommen Kinder ihren Wunschhaarschnitt in entspannter Umgebung.\nSichern Sie sich Ihren Termin mit telefonischer Anmeldung. Spontanbesuche am Mittwochnachmittag sind möglich, sofern es Platz hat.\nIch freue mich sehr auf euch, bis bald!\nSESUN COIFFURE\nFüsun",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/2/2019/11/Foto-Fuesun-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-affoltern/angebote/kindercoiffeuse/"
+  },
+  {
+   "id": "13-12931",
+   "title": "Diálogo Migratorio",
+   "gz": "GZ Oerlikon",
+   "recurrence": "biweekly",
+   "dates": [
+    {
+     "date": "2027-01-09",
+     "start": "12:00",
+     "end": "15:00"
+    }
+   ],
+   "categories": [
+    "Sprachen/Literatur",
+    "Wissen/Beratung"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "",
+   "location": "GZ Oerlikon\nGubelstrasse 10\n8050 Zürich\nCafeteria EG",
+   "cost": "Kostenlos",
+   "price_chf_min": 0.0,
+   "registration": false,
+   "notes": "Sprache: Spanisch",
+   "description": "Wie kann das Ankommen in einem neuen Land besser gelingen? Darüber wollen wir mit dir reden, unter spanischsprachigen Frauen, die in der Schweiz leben.\nFür uns ist Integration etwas, das wir gemeinsam gestalten. Im Austausch zwischen den Kulturen lernen wir uns kennen und profitieren voneinander.\nBald öffnen wir den Dialog auch für andere Sprachen.",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2026/11/07c37418-f6b6-4ea6-96a2-499c77c7fe7c-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/dialogo-migratorio/"
+  }
+ ]
+}
