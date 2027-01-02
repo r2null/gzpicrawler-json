@@ -1,9 +1,9 @@
 {
  "source": "https://gz-zh.ch",
- "generated": "2026-12-26",
+ "generated": "2027-01-02",
  "window": {
-  "start": "2026-12-26",
-  "end": "2027-01-30"
+  "start": "2027-01-02",
+  "end": "2027-02-06"
  },
  "count": 42,
  "offers": [
@@ -13,11 +13,6 @@
    "gz": "GZ Buchegg",
    "recurrence": "weekly",
    "dates": [
-    {
-     "date": "2026-12-26",
-     "start": "00:00",
-     "end": "23:00"
-    },
     {
      "date": "2027-01-02",
      "start": "00:00",
@@ -42,6 +37,11 @@
      "date": "2027-01-30",
      "start": "00:00",
      "end": "23:00"
+    },
+    {
+     "date": "2027-02-06",
+     "start": "00:00",
+     "end": "23:00"
     }
    ],
    "categories": [
@@ -61,48 +61,6 @@
    "description": "Residenz\nHast Du eine Idee, die Du ausprobieren möchtest? Brauchst Du einen Ort, an dem Du ohne Produktionszwang experimentieren kann?\nWir bieten Raum im Kellertheater im GZ Buchegg für Projekte von Kulturschaffenden die für Junges Publikum arbeiten.\nZeitraum: 1-3 Wochen\nBühnenfläche 50qm, 45 Plätze, LED Lichtsystem, Soundsystem, Beamer und Leinwand.",
    "image_url": "https://gz-zh.ch/app/uploads/sites/5/2024/05/20231101_085233-1190x1190.jpg",
    "url": "https://gz-zh.ch/gz-buchegg/angebote/residenz-im-kellertheater/"
-  },
-  {
-   "id": "5-955",
-   "title": "Tischbomben-Basteln",
-   "gz": "GZ Buchegg",
-   "recurrence": "multiday",
-   "dates": [
-    {
-     "date": "2026-12-27",
-     "start": "13:00",
-     "end": "17:00"
-    },
-    {
-     "date": "2026-12-28",
-     "start": "13:00",
-     "end": "17:00"
-    },
-    {
-     "date": "2026-12-29",
-     "start": "13:00",
-     "end": "17:00"
-    }
-   ],
-   "categories": [
-    "Ferienangebote",
-    "Werken/Gestalten"
-   ],
-   "target_groups": [
-    "erwachsene",
-    "familien",
-    "jugendliche",
-    "kinder"
-   ],
-   "schedule": "",
-   "location": "Im grossen Saal",
-   "cost": "CHF 13.00/17.00 (kleine/grosse Tischbombe)\nMit der Kulturlegi je CHF 05.00 Rabatt.",
-   "price_chf_min": 5.0,
-   "registration": true,
-   "notes": "",
-   "description": "Ende des Jahres 2026 findet wieder das legendäre Dekorieren und Befüllen von Tischbomben statt. Bastelmaterial für das kreative Dekorieren der Tischbomben ist vorhanden. Zum befüllen kannst du auch gerne eigene Sachen (nicht zu schwer) wie Süssigkeiten mitbringen. Für Kinder, Jugendliche und Erwachsene.",
-   "image_url": "https://gz-zh.ch/app/uploads/sites/5/2018/11/Tischbombe3-1190x1190.jpg",
-   "url": "https://gz-zh.ch/gz-buchegg/angebote/tischbomben-basteln/"
   },
   {
    "id": "13-5316",
@@ -224,6 +182,36 @@
      "date": "2027-01-29",
      "start": "09:00",
      "end": "17:00"
+    },
+    {
+     "date": "2027-01-31",
+     "start": "14:00",
+     "end": "18:00"
+    },
+    {
+     "date": "2027-02-01",
+     "start": "13:30",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-02",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-04",
+     "start": "09:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-05",
+     "start": "09:00",
+     "end": "17:00"
     }
    ],
    "categories": [
@@ -268,6 +256,11 @@
     },
     {
      "date": "2027-01-25",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-01",
      "start": "14:00",
      "end": "17:00"
     }
@@ -395,6 +388,31 @@
      "date": "2027-01-29",
      "start": "14:00",
      "end": "17:00"
+    },
+    {
+     "date": "2027-02-01",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-02",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-04",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-05",
+     "start": "14:00",
+     "end": "17:00"
     }
    ],
    "categories": [
@@ -438,6 +456,11 @@
     },
     {
      "date": "2027-01-25",
+     "start": "16:10",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-01",
      "start": "16:10",
      "end": "17:30"
     }
@@ -501,6 +524,16 @@
     },
     {
      "date": "2027-01-28",
+     "start": "08:30",
+     "end": "11:30"
+    },
+    {
+     "date": "2027-02-02",
+     "start": "08:30",
+     "end": "11:30"
+    },
+    {
+     "date": "2027-02-04",
      "start": "08:30",
      "end": "11:30"
     }
@@ -605,6 +638,26 @@
     },
     {
      "date": "2027-01-29",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-02",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-04",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-05",
      "start": "10:00",
      "end": "17:30"
     }
@@ -714,6 +767,26 @@
      "date": "2027-01-29",
      "start": "10:00",
      "end": "17:30"
+    },
+    {
+     "date": "2027-02-02",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-04",
+     "start": "10:00",
+     "end": "17:30"
+    },
+    {
+     "date": "2027-02-05",
+     "start": "10:00",
+     "end": "17:30"
     }
    ],
    "categories": [
@@ -793,6 +866,21 @@
      "date": "2027-01-28",
      "start": "14:00",
      "end": "17:00"
+    },
+    {
+     "date": "2027-02-02",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "14:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-04",
+     "start": "14:00",
+     "end": "17:00"
     }
    ],
    "categories": [
@@ -837,6 +925,11 @@
      "date": "2027-01-27",
      "start": "09:30",
      "end": "12:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "09:30",
+     "end": "12:00"
     }
    ],
    "categories": [
@@ -879,6 +972,11 @@
     },
     {
      "date": "2027-01-27",
+     "start": "10:45",
+     "end": "11:30"
+    },
+    {
+     "date": "2027-02-03",
      "start": "10:45",
      "end": "11:30"
     }
@@ -926,6 +1024,11 @@
      "date": "2027-01-27",
      "start": "12:00",
      "end": "14:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "12:00",
+     "end": "14:00"
     }
    ],
    "categories": [
@@ -971,6 +1074,11 @@
     },
     {
      "date": "2027-01-27",
+     "start": "13:30",
+     "end": "14:30"
+    },
+    {
+     "date": "2027-02-03",
      "start": "13:30",
      "end": "14:30"
     }
@@ -1034,6 +1142,16 @@
     },
     {
      "date": "2027-01-30",
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "14:00",
+     "end": "18:00"
+    },
+    {
+     "date": "2027-02-06",
      "start": "13:00",
      "end": "17:00"
     }
@@ -1103,6 +1221,16 @@
      "date": "2027-01-30",
      "start": "13:00",
      "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "14:00",
+     "end": "18:00"
+    },
+    {
+     "date": "2027-02-06",
+     "start": "13:00",
+     "end": "17:00"
     }
    ],
    "categories": [
@@ -1150,6 +1278,11 @@
      "date": "2027-01-27",
      "start": "14:00",
      "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "14:00",
+     "end": "17:00"
     }
    ],
    "categories": [
@@ -1177,6 +1310,11 @@
    "dates": [
     {
      "date": "2027-01-06",
+     "start": "15:15",
+     "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
      "start": "15:15",
      "end": "17:00"
     }
@@ -1223,6 +1361,11 @@
      "date": "2027-01-28",
      "start": "09:30",
      "end": "11:30"
+    },
+    {
+     "date": "2027-02-04",
+     "start": "09:30",
+     "end": "11:30"
     }
    ],
    "categories": [
@@ -1265,6 +1408,11 @@
     },
     {
      "date": "2027-01-28",
+     "start": "09:30",
+     "end": "11:30"
+    },
+    {
+     "date": "2027-02-04",
      "start": "09:30",
      "end": "11:30"
     }
@@ -1352,6 +1500,11 @@
      "date": "2027-01-29",
      "start": "14:30",
      "end": "15:20"
+    },
+    {
+     "date": "2027-02-05",
+     "start": "14:30",
+     "end": "15:20"
     }
    ],
    "categories": [
@@ -1393,6 +1546,11 @@
     },
     {
      "date": "2027-01-30",
+     "start": "09:30",
+     "end": "13:30"
+    },
+    {
+     "date": "2027-02-06",
      "start": "09:30",
      "end": "13:30"
     }
@@ -1472,6 +1630,11 @@
      "date": "2027-01-24",
      "start": "14:00",
      "end": "18:00"
+    },
+    {
+     "date": "2027-01-31",
+     "start": "14:00",
+     "end": "18:00"
     }
    ],
    "categories": [
@@ -1548,6 +1711,11 @@
      "date": "2027-01-25",
      "start": "17:00",
      "end": "18:00"
+    },
+    {
+     "date": "2027-02-01",
+     "start": "17:00",
+     "end": "18:00"
     }
    ],
    "categories": [
@@ -1590,6 +1758,11 @@
      "date": "2027-01-27",
      "start": "14:00",
      "end": "17:00"
+    },
+    {
+     "date": "2027-02-03",
+     "start": "14:00",
+     "end": "17:00"
     }
    ],
    "categories": [
@@ -1626,6 +1799,11 @@
     },
     {
      "date": "2027-01-27",
+     "start": "14:00",
+     "end": "16:30"
+    },
+    {
+     "date": "2027-02-03",
      "start": "14:00",
      "end": "16:30"
     }
@@ -1706,6 +1884,11 @@
     },
     {
      "date": "2027-01-29",
+     "start": "09:30",
+     "end": "11:30"
+    },
+    {
+     "date": "2027-02-05",
      "start": "09:30",
      "end": "11:30"
     }
@@ -2071,6 +2254,39 @@
    "description": "Gemeinsam kreativ – Keramik gestalten für Kinder mit Bezugspersonen\nTaucht ein in die bunte Welt der Keramik! In unserem neuen Samstagsatelier können Kinder zusammen mit einer vertrauten Bezugsperson/ihren Eltern ihrer Kreativität freien Lauf lassen. Ob Becher, Schale oder Fantasiefigur – hier entstehen kleine Kunstwerke aus Ton, die bemalt und gebrannt zu einzigartigen Erinnerungen werden. Ihr könnt mit verschiedenen aufbauenden Keramiktechniken arbeiten, die Vorort gezeigt werden. Die Objekte können frei von euch mit Engoben bemalt werden und werden nach dem Vorbrand von uns glasiert, ihr dürft eure fertigen Objekte dann ca. vier Wochen später im GZ abholen.\nWir arbeiten mit hochbrand Ton und Engoben (verschiedene Farben vorhanden).\nWir haben keine Drehscheiben.\nWerkzeuge und Material sind vorhanden.\nMaterialkosten: CHF 3.00 pro 100g\nDie fertiggebrannten Arbeiten werden im GZ Oerlikon maximal 6 Monate aufbewahrt.",
    "image_url": "https://gz-zh.ch/app/uploads/sites/13/2024/10/RASPOP3-1190x1190.jpg",
    "url": "https://gz-zh.ch/gz-oerlikon/angebote/keramik-werkstatt-2/"
+  },
+  {
+   "id": "13-12749",
+   "title": "Klangvolle Geschichten",
+   "gz": "GZ Oerlikon",
+   "recurrence": "single",
+   "dates": [
+    {
+     "date": "2027-01-31",
+     "start": "16:00",
+     "end": "16:45"
+    }
+   ],
+   "categories": [
+    "Events",
+    "Musik"
+   ],
+   "target_groups": [
+    "erwachsene",
+    "familien",
+    "jugendliche",
+    "kinder",
+    "seniorinnen"
+   ],
+   "schedule": "",
+   "location": "2. OG, Gruppenraum",
+   "cost": "kostenlos",
+   "price_chf_min": 0.0,
+   "registration": true,
+   "notes": "Klangvolle Geschichten mit Eva\nKomm mit auf eine Reise voller Abenteuer! Ich erwecke spannende Geschichten zum Leben – begleitet von zauberhafter Musik, die zum Träumen einlädt. Ein Erlebnis für kleine und grosse Ohren. Am Schluss singen wir gemeinsam einige Kinderlieder.\nFür Kinder ab 3 Jahren mit Begleitung\nEintritt frei, Kollekte",
+   "description": "",
+   "image_url": "https://gz-zh.ch/app/uploads/sites/13/2026/11/IMG_7661-1190x1190.webp",
+   "url": "https://gz-zh.ch/gz-oerlikon/angebote/klangvolle-geschichten/"
   }
  ]
 }
